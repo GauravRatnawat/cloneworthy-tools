@@ -1,0 +1,10 @@
+{
+  "name": "cloneworthy-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free browser tools to check a GitHub repo, read its install script, and build a Docker sandbox before you run it.",
+  "scripts": {
+    "test": "node --test sandbox/logic.test.mjs install-script/analyse.test.mjs",
+    "start": "python3 -m http.server 8000"
+  }
+}

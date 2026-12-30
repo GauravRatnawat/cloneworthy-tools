@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>GitHub repo check: what runs before you say yes</title>
+<meta name="description" content="Paste a GitHub repo. See which files run code by themselves when you install it or open it, plus license, age and upkeep. Free, no account.">
+<meta property="og:title" content="GitHub repo check: what runs before you say yes">
+<meta property="og:description" content="Paste a GitHub repo. See which files run code by themselves when you install it or open it, plus license, age and upkeep. Free, no account.">
+<meta property="og:image" content="https://gauravratnawat.github.io/cloneworthy-tools/share.png">
+<meta property="og:url" content="https://gauravratnawat.github.io/cloneworthy-tools/repo-check/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gauravratnawat.github.io/cloneworthy-tools/repo-check/">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../tools.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="https://gauravratnawat.com/cloneworthy/">CloneWorthy</a><nav aria-label="Tools">
+<a href="./" aria-current="page">Repo check</a>
+<a href="../install-script/">Install script reader</a>
+<a href="../sandbox/">Sandbox builder</a>
+</nav></header>
+<div class="pitch"><h1>See what a repo runs before you clone it.</h1>
+<p>Some repos run code the moment you install them or open the folder. Paste one and see which files do that, with the exact lines.</p>
+<form class="ask" id="ask">
+<label for="repo">GitHub repo</label>
+<div class="row"><input id="repo" name="repo" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="owner/repo or a github.com link" required><button type="submit">Check repo</button></div>
+<p class="hint">Try one: <button class="plain" type="button" data-repo="facebook/react">facebook/react</button> <button class="plain" type="button" data-repo="pallets/flask">pallets/flask</button> <button class="plain" type="button" data-repo="astral-sh/uv">astral-sh/uv</button></p>
+<p class="hint" id="status" aria-live="polite"></p>
+<div class="error" id="error" role="alert" hidden></div>
+</form>
+</div>
+<img class="host" src="../hosts/ada-wait.webp" width="440" height="591" alt="">
+</div>
+<main>
+<div id="results"></div>
+</main>
+<footer><p>CloneWorthy runs trending GitHub repos and shows what happened. <a href="https://gauravratnawat.com/cloneworthy/">See every tested repo</a>.</p></footer>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
