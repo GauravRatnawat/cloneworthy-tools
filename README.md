@@ -2,7 +2,7 @@
 
 Free browser tools. Use them before you run code from stranger repo.
 
-Live page: https://gauravratnawat.github.io/cloneworthy-tools/
+Live page: https://gauravratnawat.com/cloneworthy-tools/
 
 ## Tools
 
